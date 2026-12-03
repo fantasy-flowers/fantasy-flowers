@@ -62,50 +62,6 @@ Here are some ideas to get you started:
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-20%20hrs%2050%20mins-blue?style=flat)
 
-**我是夜猫 🦉** 
-
-```text
-🌞 早晨                     81 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.56 % 
-🌆 白天                     161 commits         █████░░░░░░░░░░░░░░░░░░░░   20.99 % 
-🌃 傍晚                     278 commits         █████████░░░░░░░░░░░░░░░░   36.25 % 
-🌙 晚上                     247 commits         ████████░░░░░░░░░░░░░░░░░   32.20 % 
-```
-📅 **星期六 时的我最有干劲** 
-
-```text
-星期一                      58 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.56 % 
-星期二                      82 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.69 % 
-星期三                      157 commits         █████░░░░░░░░░░░░░░░░░░░░   20.47 % 
-星期四                      84 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.95 % 
-星期五                      125 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.30 % 
-星期六                      161 commits         █████░░░░░░░░░░░░░░░░░░░░   20.99 % 
-星期日                      100 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.04 % 
-```
-
-
-📊 **本周消耗时间** 
-
-```text
-💬 编程语言: 
-Markdown                 7 hrs 1 min         ████████████████████░░░░░   81.52 % 
-Git Config               27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.33 % 
-HTML                     27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.30 % 
-JavaScript               20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.92 % 
-YAML                     13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.52 % 
-
-🔥 编辑器: 
-VS Code                  8 hrs 37 mins       █████████████████████████   100.00 % 
-
-💻 操作系统: 
-Windows                  8 hrs 37 mins       █████████████████████████   100.00 % 
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-No AI Coding Activity Tracked This Week
-```
-
 **我最常使用 Python** 
 
 ```text
@@ -119,7 +75,7 @@ TypeScript               1 repo              ██░░░░░░░░░�
 
 
 
- Last Updated on 2026-12-02 15:13:31 UTC
+ Last Updated on 2026-12-03 19:47:30 UTC
 <!--END_SECTION:waka-->
 
 
