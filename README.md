@@ -58,9 +58,53 @@ Here are some ideas to get you started:
 
 #### coding time
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-83%20hrs%2019%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-86%20hrs%2058%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-20%20hrs%2050%20mins-blue?style=flat)
+
+**我是夜猫 🦉** 
+
+```text
+🌞 早晨                     81 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.53 % 
+🌆 白天                     161 commits         █████░░░░░░░░░░░░░░░░░░░░   20.94 % 
+🌃 傍晚                     279 commits         █████████░░░░░░░░░░░░░░░░   36.28 % 
+🌙 晚上                     248 commits         ████████░░░░░░░░░░░░░░░░░   32.25 % 
+```
+📅 **星期六 时的我最有干劲** 
+
+```text
+星期一                      58 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.54 % 
+星期二                      82 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.66 % 
+星期三                      158 commits         █████░░░░░░░░░░░░░░░░░░░░   20.55 % 
+星期四                      84 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.92 % 
+星期五                      126 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.38 % 
+星期六                      161 commits         █████░░░░░░░░░░░░░░░░░░░░   20.94 % 
+星期日                      100 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.00 % 
+```
+
+
+📊 **本周消耗时间** 
+
+```text
+💬 编程语言: 
+Markdown                 8 hrs 43 mins       █████████████████████░░░░   82.94 % 
+Git Config               27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.36 % 
+YAML                     22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.52 % 
+TypeScript               14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.37 % 
+JSON                     12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.94 % 
+
+🔥 编辑器: 
+VS Code                  10 hrs 30 mins      █████████████████████████   100.00 % 
+
+💻 操作系统: 
+Windows                  10 hrs 30 mins      █████████████████████████   100.00 % 
+```
+
+🤖 **AI Coding This Week** 
+
+```text
+No AI Coding Activity Tracked This Week
+```
 
 **我最常使用 Python** 
 
@@ -75,7 +119,7 @@ TypeScript               1 repo              ██░░░░░░░░░�
 
 
 
- Last Updated on 2026-12-03 19:47:30 UTC
+ Last Updated on 2026-12-05 01:09:55 UTC
 <!--END_SECTION:waka-->
 
 
