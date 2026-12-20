@@ -58,7 +58,7 @@ Here are some ideas to get you started:
 
 #### coding time
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-87%20hrs%2055%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-88%20hrs%2010%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-20%20hrs%2050%20mins-blue?style=flat)
 
@@ -66,20 +66,20 @@ Here are some ideas to get you started:
 
 ```text
 🌞 早晨                     116 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.11 % 
-🌆 白天                     360 commits         ███████░░░░░░░░░░░░░░░░░░   28.28 % 
-🌃 傍晚                     457 commits         █████████░░░░░░░░░░░░░░░░   35.90 % 
-🌙 晚上                     340 commits         ███████░░░░░░░░░░░░░░░░░░   26.71 % 
+🌆 白天                     360 commits         ███████░░░░░░░░░░░░░░░░░░   28.26 % 
+🌃 傍晚                     457 commits         █████████░░░░░░░░░░░░░░░░   35.87 % 
+🌙 晚上                     341 commits         ███████░░░░░░░░░░░░░░░░░░   26.77 % 
 ```
 📅 **星期六 时的我最有干劲** 
 
 ```text
 星期一                      60 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   04.71 % 
-星期二                      86 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.76 % 
-星期三                      238 commits         █████░░░░░░░░░░░░░░░░░░░░   18.70 % 
-星期四                      86 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.76 % 
-星期五                      303 commits         ██████░░░░░░░░░░░░░░░░░░░   23.80 % 
-星期六                      329 commits         ██████░░░░░░░░░░░░░░░░░░░   25.84 % 
-星期日                      171 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.43 % 
+星期二                      86 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.75 % 
+星期三                      238 commits         █████░░░░░░░░░░░░░░░░░░░░   18.68 % 
+星期四                      86 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.75 % 
+星期五                      303 commits         ██████░░░░░░░░░░░░░░░░░░░   23.78 % 
+星期六                      329 commits         ██████░░░░░░░░░░░░░░░░░░░   25.82 % 
+星期日                      172 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.50 % 
 ```
 
 
@@ -87,17 +87,17 @@ Here are some ideas to get you started:
 
 ```text
 💬 编程语言: 
-Markdown                 57 mins             ███████████████████████░░   90.18 % 
-JSON                     4 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.29 % 
-TypeScript               1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.78 % 
-Other                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.54 % 
-TSConfig                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.15 % 
+Markdown                 59 mins             ████████████████████░░░░░   80.67 % 
+HTML                     5 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.26 % 
+JSON                     4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.59 % 
+Vue                      1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.31 % 
+TypeScript               1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.54 % 
 
 🔥 编辑器: 
-VS Code                  1 hr 3 mins         █████████████████████████   100.00 % 
+VS Code                  1 hr 13 mins        █████████████████████████   100.00 % 
 
 💻 操作系统: 
-Windows                  1 hr 3 mins         █████████████████████████   100.00 % 
+Windows                  1 hr 13 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -119,7 +119,7 @@ C#                       2 repos             ███░░░░░░░░�
 
 
 
- Last Updated on 2026-12-19 21:34:00 UTC
+ Last Updated on 2026-12-20 21:50:42 UTC
 <!--END_SECTION:waka-->
 
 
